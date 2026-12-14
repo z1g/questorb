@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: QuestOrb
+## Notes: Quest-item orb. Center follows your super-tracked quest; the ring holds the others.
+## Author: Chicken, master of poultry
+## Version: 1.0.0
+## SavedVariables: QuestOrbDB
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+
+QuestOrb.lua
